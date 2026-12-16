@@ -20,6 +20,10 @@ Apoiar atividades de suporte técnico (N2/N3), análise de incidentes e manuten�
 - SQL / PL-SQL
 - Bash (Linux)
 
+## 📚 Oracle Hands-on Labs
+
+- [Lab #01 — Oracle Database 19c: Da instância ociosa ao banco operacional](Oracle/Hands-on-Labs/Lab-01-Instance-Startup/README.md)
+
 ## 👨‍💻 Autor
 
 David Lima
